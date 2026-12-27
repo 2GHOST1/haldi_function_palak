@@ -2,7 +2,7 @@
 window.CARD = {
   // Song: put any MP3 in the "songs" folder and write its file name here.
   // Included: "haldi-bansuri.mp3", "dhol-baraat.mp3", "romantic-bansuri.mp3"
-  song: "haldi-bansuri.mp3",
+  song: "Goldie_Sohel_-_Aaj_Sajeya_(mp3.pm).mp3",
   songStartsAt: 0,
 
   // Programme: fill in a time when it is fixed, for example time: "11:00 am".
